@@ -1,5 +1,3 @@
-# Redis Prayer Times
-
 ## Overview
 **Redis Prayer Times** is a lightweight and efficient solution for storing and retrieving Islamic prayer times using Redis as the primary database.  
 It is designed for speed, simplicity, and easy integration into existing applications or APIs.
