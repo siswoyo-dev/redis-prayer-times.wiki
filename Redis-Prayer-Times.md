@@ -22,6 +22,7 @@ cd redis-prayer-times
 
 # Install dependencies (example: Node.js)
 npm install
+```
 
 Contributing
 Pull requests are welcome.
